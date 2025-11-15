@@ -42,7 +42,6 @@
     claimed: bool
   }
 )
-
 ;; Epoch statistics
 (define-map epoch-stats
   uint
