@@ -52,7 +52,6 @@
     distributed: uint
   }
 )
-
 ;; Initialize tier configuration
 (map-set tier-config u1 {min-score: u0, max-score: u100, multiplier: u1})
 (map-set tier-config u2 {min-score: u101, max-score: u500, multiplier: u2})
