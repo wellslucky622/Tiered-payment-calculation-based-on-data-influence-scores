@@ -254,7 +254,6 @@
     (ok (map submit-score-helper users scores))
   )
 )
-
 (define-private (submit-score-helper (user principal) (score uint))
   (match (submit-score user score)
     success true
