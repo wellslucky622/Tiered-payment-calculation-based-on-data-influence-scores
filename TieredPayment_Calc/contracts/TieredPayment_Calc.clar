@@ -247,7 +247,6 @@
     }))
   )
 )
-
 ;; Batch submit scores (for efficiency)
 (define-public (batch-submit-scores (users (list 50 principal)) (scores (list 50 uint)))
   (begin
