@@ -115,7 +115,6 @@
 )
 
 ;; Public functions
-
 (define-public (start-new-epoch (reward-pool uint))
   (begin
     (asserts! (is-eq tx-sender contract-owner) err-owner-only)
